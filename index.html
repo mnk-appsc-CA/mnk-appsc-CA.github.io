@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APPSC కరెంట్ అఫైర్స్ | Group 1 &amp; Group 2</title>
+<meta name="description" content="APPSC Group 1 మరియు Group 2 కోసం తెలుగు కరెంట్ అఫైర్స్ — నెలవారీగా, ముఖ్యాంశాలు, వన్-లైనర్లు, MCQలు.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7c2d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <h1>APPSC కరెంట్ అఫైర్స్</h1>
+  <p class="sub">Group 1 &amp; Group 2 • తెలుగులో ముఖ్యాంశాలు • కరెంట్ అఫైర్స్ 30 మార్కులు</p>
+  <div class="countdowns" id="countdowns" aria-live="polite"></div>
+  <p class="updated" id="updated"></p>
+</header>
+
+<nav class="modes" role="tablist" aria-label="విధానం">
+  <button data-mode="cards" class="mode active" type="button">కార్డులు</button>
+  <button data-mode="oneliners" class="mode" type="button">వన్-లైనర్లు</button>
+  <button data-mode="quiz" class="mode" type="button">క్విజ్</button>
+</nav>
+
+<section class="controls">
+  <label class="searchbox">
+    <span>వెతకండి</span>
+    <input id="search" type="search" placeholder="ఉదా: భోగాపురం, RBI, పద్మ…" autocomplete="off">
+  </label>
+  <div class="chips" id="months" aria-label="నెల ఎంచుకోండి"></div>
+  <div class="chips" id="categories" aria-label="వర్గం ఎంచుకోండి"></div>
+  <div class="chips small">
+    <button id="onlyStarred" class="chip toggle" type="button">★ నా స్టార్ చేసినవి</button>
+    <button id="onlyPending" class="chip toggle" type="button">చదవాల్సినవి మాత్రమే</button>
+  </div>
+  <p class="progress" id="progress"></p>
+</section>
+
+<main id="main">
+  <p class="loading" id="loading">లోడ్ అవుతోంది…</p>
+  <section id="cards"></section>
+  <section id="oneliners" hidden></section>
+  <section id="quiz" hidden></section>
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<footer>
+  <p>ప్రతిరోజూ కొత్త అంశాలు ఇదే లింక్‌లో చేరుతాయి. పేజీని రిఫ్రెష్ చేయండి.</p>
+  <p>★ = జన–జులై 2026 పెద్ద అంశాలు మాత్రమే. ఆగస్టు 2026 నుంచి పూర్తి ముఖ్యాంశాలు.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
